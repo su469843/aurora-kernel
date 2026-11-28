@@ -6,7 +6,3 @@ build/
 .trae-html-share-packages/
 *.log
 xcuserdata/
-.vs/
-bin/
-obj/
-TestResults/
